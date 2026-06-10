@@ -1,0 +1,14 @@
+{
+  "name": "mediguide-ai-workspace",
+  "version": "1.0.0",
+  "description": "MediGuide AI Full Stack Application Workspace",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install --prefix backend --ignore-scripts && npm install --prefix frontend --ignore-scripts",
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
